@@ -6,7 +6,7 @@
 
 ### 🚀 Sobre mim
 - 💻 Atuando na manutenção e otimização de **sistemas computacionais** para empresas de diversos segmentos.
-- 📚 Estudante do 7º semestre de **Tecnólogo em Ciência da Computação** na **USJT**.
+- 📚 Graduando de **Tecnólogo em Ciência da Computação** na **USJT**.
 - 🔍 Interessado em desenvolvimento web, acessibilidade e IA's.
 
 
