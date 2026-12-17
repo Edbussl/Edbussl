@@ -4,11 +4,10 @@
 
 ---
 
-### 🚀 Sobre mim
 - 💻 Atuando na manutenção e otimização de **sistemas computacionais** para empresas de diversos segmentos.
 - 📚 Graduando de **Tecnólogo em Ciência da Computação** na **USJT**.
 - 🔍 Interessado em desenvolvimento web, acessibilidade e IA's.
-
+- 🤖 Utilizo o **Claude Pro** para otimização de projetos.
 
 ---
 
